@@ -1,0 +1,508 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="سجل المرضي الطبي" id="M7zAm4t5dRPD9dmWp8N3">
+    <mxGraphModel dx="3280" dy="1408" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="550" y="194" width="520" height="630" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-8" value="" style="rounded=0;whiteSpace=wrap;html=1;points=[[0,0,0,0,0],[0,0.25,0,0,0],[0,0.5,0,0,0],[0,0.75,0,0,0],[0,1,0,0,0],[0.25,0,0,0,0],[0.25,1,0,0,0],[0.5,0,0,0,0],[0.5,1,0,0,0],[0.75,0,0,0,0],[0.75,1,0,0,0],[1,0,0,0,0],[1,0.25,0,0,0],[1,0.5,0,0,0],[1,0.75,0,0,0],[1,1,0,0,0]];strokeColor=#6c8ebf;fillColor=#dae8fc;" parent="1" vertex="1">
+          <mxGeometry x="-106" y="990" width="670" height="705" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-11" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="40" y="189" width="410" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-12" value="&lt;span style=&quot;font-size: 33px;&quot;&gt;ادارة المرضي&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="722.5" y="200" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-15" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;عرض بيانات المرضي&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="40" y="1000" width="390" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-17" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;&lt;b&gt;اسم المستخدم&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="110" y="240" width="290" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-18" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;&lt;b&gt;كلمة المرور&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="105" y="335" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-19" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;دخول&lt;/b&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="192.5" y="535" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-29" value="&lt;span style=&quot;font-size: 30px;&quot;&gt;حفظ&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;direction=south;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;arcSize=20;" parent="1" vertex="1">
+          <mxGeometry x="990" y="646" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-39" value="&lt;span style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;تعديل&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="80" y="1601.25" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-74" value="Assets" style="childLayout=tableLayout;recursiveResize=0;shadow=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="150" y="1100" width="380" height="434.0000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-75" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;strokeColor=inherit;fillColor=#ffffff;" parent="g2Kcfq9QstyfIqrTuxZ1-74" vertex="1">
+          <mxGeometry width="380" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-76" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;التشخيص الطبي&lt;/font&gt;" style="connectable=0;recursiveResize=0;strokeColor=#666666;fillColor=#f5f5f5;align=center;fontStyle=1;html=1;fontColor=#333333;" parent="g2Kcfq9QstyfIqrTuxZ1-75" vertex="1">
+          <mxGeometry width="120" height="103" as="geometry">
+            <mxRectangle width="120" height="103" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-77" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;بيانات الزياره&lt;/font&gt;" style="connectable=0;recursiveResize=0;strokeColor=#666666;fillColor=#f5f5f5;align=center;fontStyle=1;html=1;fontColor=#333333;" parent="g2Kcfq9QstyfIqrTuxZ1-75" vertex="1">
+          <mxGeometry x="120" width="130" height="103" as="geometry">
+            <mxRectangle width="130" height="103" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-78" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;بيانات المريض الاساسيه&lt;/font&gt;" style="connectable=0;recursiveResize=0;strokeColor=#666666;fillColor=#f5f5f5;align=center;fontStyle=1;html=1;fontColor=#333333;" parent="g2Kcfq9QstyfIqrTuxZ1-75" vertex="1">
+          <mxGeometry x="250" width="130" height="103" as="geometry">
+            <mxRectangle width="130" height="103" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-79" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;strokeColor=inherit;fillColor=#ffffff;" parent="g2Kcfq9QstyfIqrTuxZ1-74" vertex="1">
+          <mxGeometry y="103" width="380" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-80" value="" style="connectable=0;recursiveResize=0;align=center;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-79" vertex="1">
+          <mxGeometry width="120" height="77" as="geometry">
+            <mxRectangle width="120" height="77" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-81" value="" style="connectable=0;recursiveResize=0;strokeColor=#36393d;fillColor=#eeeeee;align=center;whiteSpace=wrap;html=1;" parent="g2Kcfq9QstyfIqrTuxZ1-79" vertex="1">
+          <mxGeometry x="120" width="130" height="77" as="geometry">
+            <mxRectangle width="130" height="77" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-82" value="" style="connectable=0;recursiveResize=0;strokeColor=#36393d;fillColor=#eeeeee;align=center;whiteSpace=wrap;html=1;" parent="g2Kcfq9QstyfIqrTuxZ1-79" vertex="1">
+          <mxGeometry x="250" width="130" height="77" as="geometry">
+            <mxRectangle width="130" height="77" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-83" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=1;strokeColor=inherit;fillColor=#EAF2D3;" parent="g2Kcfq9QstyfIqrTuxZ1-74" vertex="1">
+          <mxGeometry y="180" width="380" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-84" value="" style="connectable=0;recursiveResize=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-83" vertex="1">
+          <mxGeometry width="120" height="86" as="geometry">
+            <mxRectangle width="120" height="86" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-85" value="" style="connectable=0;recursiveResize=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-83" vertex="1">
+          <mxGeometry x="120" width="130" height="86" as="geometry">
+            <mxRectangle width="130" height="86" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-86" value="" style="connectable=0;recursiveResize=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-83" vertex="1">
+          <mxGeometry x="250" width="130" height="86" as="geometry">
+            <mxRectangle width="130" height="86" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-87" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=0;strokeColor=inherit;fillColor=#ffffff;" parent="g2Kcfq9QstyfIqrTuxZ1-74" vertex="1">
+          <mxGeometry y="266" width="380" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-88" value="" style="connectable=0;recursiveResize=0;strokeColor=#36393d;fillColor=#eeeeee;fontStyle=0;align=center;whiteSpace=wrap;html=1;" parent="g2Kcfq9QstyfIqrTuxZ1-87" vertex="1">
+          <mxGeometry width="120" height="78" as="geometry">
+            <mxRectangle width="120" height="78" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-89" value="" style="connectable=0;recursiveResize=0;strokeColor=#36393d;fillColor=#eeeeee;fontStyle=0;align=center;whiteSpace=wrap;html=1;" parent="g2Kcfq9QstyfIqrTuxZ1-87" vertex="1">
+          <mxGeometry x="120" width="130" height="78" as="geometry">
+            <mxRectangle width="130" height="78" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-90" value="" style="connectable=0;recursiveResize=0;strokeColor=#36393d;fillColor=#eeeeee;fontStyle=0;align=center;whiteSpace=wrap;html=1;" parent="g2Kcfq9QstyfIqrTuxZ1-87" vertex="1">
+          <mxGeometry x="250" width="130" height="78" as="geometry">
+            <mxRectangle width="130" height="78" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-91" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;dropTarget=0;collapsible=0;recursiveResize=0;expand=0;fontStyle=1;strokeColor=inherit;fillColor=#EAF2D3;" parent="g2Kcfq9QstyfIqrTuxZ1-74" vertex="1">
+          <mxGeometry y="344" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-92" value="" style="connectable=0;recursiveResize=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-91" vertex="1">
+          <mxGeometry width="120" height="90" as="geometry">
+            <mxRectangle width="120" height="90" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-93" value="" style="connectable=0;recursiveResize=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-91" vertex="1">
+          <mxGeometry x="120" width="130" height="90" as="geometry">
+            <mxRectangle width="130" height="90" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-94" value="" style="connectable=0;recursiveResize=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="g2Kcfq9QstyfIqrTuxZ1-91" vertex="1">
+          <mxGeometry x="250" width="130" height="90" as="geometry">
+            <mxRectangle width="130" height="90" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-111" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;العلاجات والادويه&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1100" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-113" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-114" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1370" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-116" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1280" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-119" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1450" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-120" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;عرض&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="380" y="1601.25" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2Kcfq9QstyfIqrTuxZ1-121" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 26px;&quot;&gt;طباعه&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="222.5" y="1601.25" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-1" value="&lt;span style=&quot;font-size: 33px;&quot;&gt;&lt;b&gt;الوظيفه&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="102.5" y="420" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-5" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;&lt;b&gt;موظف الاستقبال&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="665" y="125" width="305" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-8" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;&lt;b&gt;تسجيل الدخول&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="102.5" y="129" width="295" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-9" value="&lt;font style=&quot;font-size: 29px;&quot;&gt;&lt;b&gt;واجهات المستخدم&lt;/b&gt;&lt;/font&gt;" style="shape=tape;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="325" width="440" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-12" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="600" y="280" width="420" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-13" value="&lt;font style=&quot;font-size: 34px;&quot;&gt;&lt;b&gt;الاسم&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-14" value="&lt;span style=&quot;font-size: 34px;&quot;&gt;&lt;b&gt;التاريخ&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="892.5" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-19" value="&lt;font style=&quot;font-size: 34px;&quot;&gt;&lt;b&gt;العمر&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="610" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-23" value="&lt;font style=&quot;font-size: 34px;&quot;&gt;&lt;b&gt;النوع&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="892.5" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-24" value="&lt;font style=&quot;font-size: 34px;&quot;&gt;&lt;b&gt;تسجيل&lt;/b&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="610" y="384" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-25" value="&lt;font style=&quot;font-size: 34px;&quot;&gt;&lt;b&gt;الهاتف&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-26" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;بحث&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="510" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-27" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;اضافة مريض&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="920" y="579" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-28" value="&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;ارسال&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=24;" parent="1" vertex="1">
+          <mxGeometry x="920" y="645" width="60" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-29" value="&lt;span style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;ذياره جديده&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="570" y="585" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-30" value="&lt;font style=&quot;font-size: 27px;&quot;&gt;&lt;b&gt;سعر المقابله&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="733.75" y="720" width="152.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-32" value="&lt;b&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;ارسال&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="655" width="65" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-35" value="&lt;b&gt;&lt;font style=&quot;font-size: 31px;&quot;&gt;عرض البيانات&lt;/font&gt;&lt;/b&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="90" y="910" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-37" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;نتائج الفحوصات&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="30" y="1100" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-38" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1200" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-39" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1282.5" width="120" height="87.5" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-86" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="qYLGWoejcNSIHA5wlCcT-40" target="qYLGWoejcNSIHA5wlCcT-41" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-40" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1370" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-41" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1450" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-42" value="&lt;font style=&quot;font-size: 32px;&quot;&gt;&lt;b&gt;واجهة الطبيب&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="860" y="909" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-43" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="695" y="969" width="635" height="731" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-47" value="" style="rounded=1;whiteSpace=wrap;html=1;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="991.25" width="130" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-49" value="&lt;b&gt;&lt;font style=&quot;font-size: 26px;&quot;&gt;قائمة الانتظار&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="990" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-50" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="720" y="1070" width="450" height="590" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-51" value="&lt;font style=&quot;font-size: 39px;&quot;&gt;&lt;b&gt;السجل الطبي&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="780" y="1010" width="330" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-53" value="&lt;font style=&quot;font-size: 34px;&quot;&gt;&lt;b style=&quot;&quot;&gt;العمر&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="757.5" y="1130" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-54" value="&lt;b&gt;&lt;font style=&quot;font-size: 33px;&quot;&gt;التاريخ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1020" y="1130" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-55" value="&lt;b&gt;&lt;font style=&quot;font-size: 35px;&quot;&gt;االاسم&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="892.5" y="1130" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-56" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="990" y="1236.25" width="150" height="243.75" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-57" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="765" y="1230" width="147.5" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-59" value="&lt;b&gt;&lt;font style=&quot;font-size: 27px;&quot;&gt;حفظ&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="807.5" y="1550" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-60" value="&lt;b&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;العلاج&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="762.5" y="1230" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-61" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b style=&quot;&quot;&gt;التشخيص&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="990" y="1230" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-66" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="814" y="1860" width="593.75" height="710" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-89" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="qYLGWoejcNSIHA5wlCcT-67" target="qYLGWoejcNSIHA5wlCcT-66" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-67" value="&lt;font style=&quot;font-size: 43px;&quot;&gt;&lt;b&gt;واجهه المعمل&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="961.88" y="1798" width="310" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-68" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b&gt;التاريخ&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1230" y="1970" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-70" value="&lt;b&gt;&lt;font style=&quot;font-size: 40px;&quot;&gt;العمر&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="1970" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-71" value="&lt;b&gt;&lt;font style=&quot;font-size: 43px;&quot;&gt;الاسم&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1070" y="1970" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-80" value="&lt;font style=&quot;font-size: 39px;&quot;&gt;&lt;b&gt;نتيجة الفحص&lt;/b&gt;&lt;/font&gt;" style="rounded=1;absoluteArcSize=1;html=1;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="860" y="2080" width="450" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-81" value="" style="html=1;shape=mxgraph.er.anchor;whiteSpace=wrap;" parent="qYLGWoejcNSIHA5wlCcT-80" vertex="1">
+          <mxGeometry width="225" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-82" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 38px;&quot;&gt;نوع الفحص&lt;/font&gt;&lt;/b&gt;" style="rounded=1;absoluteArcSize=1;html=1;arcSize=10;whiteSpace=wrap;points=[];strokeColor=inherit;fillColor=inherit;" parent="qYLGWoejcNSIHA5wlCcT-80" vertex="1">
+          <mxGeometry x="330" width="180" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-83" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="807.5" y="2750" width="663.75" height="722" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-88" value="&lt;b&gt;&lt;font style=&quot;font-size: 47px;&quot;&gt;حفظ&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="870" y="2440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-90" value="&lt;b&gt;&lt;font style=&quot;font-size: 43px;&quot;&gt;لوحة تحكم المدير&lt;/font&gt;&lt;/b&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="920" y="2680" width="417.5" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-91" value="&lt;span style=&quot;font-size: 52px;&quot;&gt;&lt;b&gt;ادارة الحسابات&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="917.5" y="2820" width="425" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-92" value="&lt;font style=&quot;font-size: 56px;&quot;&gt;&lt;b&gt;مراقبة النظام&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="929.38" y="3060" width="420" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="qYLGWoejcNSIHA5wlCcT-93" value="&lt;font style=&quot;font-size: 40px;&quot;&gt;&lt;b&gt;السعر&lt;/b&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1230" y="2450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tKuJoa4tFe6Db888kt4Z-2" value="&lt;font style=&quot;font-size: 37px;&quot;&gt;&lt;b&gt;تعديل&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1090" y="3355" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tKuJoa4tFe6Db888kt4Z-3" value="&lt;b&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;حذف&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="887.5" y="3355" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tKuJoa4tFe6Db888kt4Z-4" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;&lt;b&gt;اضافه&lt;/b&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;" parent="1" vertex="1">
+          <mxGeometry x="1293.75" y="3360" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-6" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;رجوع&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-80" y="1600" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-7" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=43;" parent="1" vertex="1">
+          <mxGeometry x="490" y="8808" width="120" height="2617" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-16" value="&lt;font style=&quot;font-size: 41px;&quot;&gt;&lt;b&gt;واجهة الممرض&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="1780" width="420" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-17" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-160" y="1848" width="670" height="762" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-18" value="&lt;span style=&quot;font-size: 43px;&quot;&gt;&lt;b&gt;الاسم رباعي&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="1920" width="505" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-19" value="&lt;font style=&quot;font-size: 49px;&quot;&gt;&lt;b&gt;تعليقات الطبيب&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="2140" width="510" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-20" value="&lt;font style=&quot;font-size: 44px;&quot;&gt;&lt;b&gt;ملاحظات التمريض&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-80" y="2300" width="500" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-21" value="&lt;font style=&quot;font-size: 37px;&quot;&gt;&lt;b&gt;العمر&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="222.5" y="2039" width="197.5" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-23" value="&lt;font style=&quot;font-size: 39px;&quot;&gt;&lt;b&gt;رقم الملف&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-90" y="2038" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-24" value="&lt;font style=&quot;font-size: 41px;&quot;&gt;&lt;b&gt;حفظ&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="102.5" y="2470" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-26" value="&lt;font style=&quot;font-size: 41px;&quot;&gt;&lt;b&gt;واجهة تسجيل الخروج&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="-70" y="2800" width="440" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-27" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-155" y="2867" width="640" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Al4kBQB0H9FmKF-rLPFW-28" value="&lt;font style=&quot;font-size: 48px;&quot;&gt;&lt;b&gt;خروج&lt;/b&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="3030" width="290" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--1" value="&lt;font style=&quot;font-size: 69px;&quot;&gt;&lt;b&gt;الهيكل العام للنظام&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="110" y="3680" width="920" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--2" value="&lt;font style=&quot;font-size: 55px;&quot;&gt;&lt;b&gt;المستخدم&lt;/b&gt;&lt;/font&gt;" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="238.75" y="3890" width="612.5" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--4" value="&lt;span style=&quot;font-size: 62px;&quot;&gt;&lt;b&gt;واجهة المستخدم(صفحات الويب)&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="222.5" y="4390" width="690" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--6" value="&lt;font style=&quot;font-size: 52px;&quot;&gt;&lt;b&gt;قاعدة البيانات&lt;/b&gt;&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="381" y="4830" width="384" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--8" value="&lt;font style=&quot;font-size: 58px;&quot;&gt;&lt;b&gt;الخادم(backend)&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="215" y="4610" width="690" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--24" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="4280" width="60" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--34" value="" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="540" y="4500" width="60" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--35" value="" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="543" y="4720" width="60" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--48" value="&lt;font style=&quot;font-size: 83px;&quot;&gt;&lt;b style=&quot;&quot;&gt;قاعدة البيانات&lt;/b&gt;&lt;/font&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="102.5" y="5370" width="930" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--55" value="" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-530" y="5670" width="570" height="740" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--56" value="" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1020" y="5680" width="600" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--57" value="&lt;font style=&quot;font-size: 58px;&quot;&gt;&lt;b&gt;جدول المستخدمين&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="1020" y="5670" width="600" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--58" value="" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="270" y="5670" width="590" height="840" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--59" value="&lt;font style=&quot;font-size: 58px;&quot;&gt;&lt;b style=&quot;&quot;&gt;جدول المرضي&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="270" y="5670" width="590" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--60" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="5790" width="490" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--61" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;اسم المريض&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="5910" width="490" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--62" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;تاريخ الميلاد&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="6035" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--63" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;الجنس&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="6150" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--64" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;رقم الهاتف&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="6260" width="460" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--65" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;االعنوان&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="6390" width="450" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--66" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;id&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1070" y="5790" width="500" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--67" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;اسم المستخدم&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1070" y="5910" width="490" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--68" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;كلمة المرور&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1077.5" y="6035" width="485" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--69" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;الوظيفه&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1082.5" y="6150" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--71" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-500" y="5790" width="490" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--72" value="&lt;font style=&quot;font-size: 58px;&quot;&gt;&lt;b&gt;جدول السجلات الطبيه&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="-530" y="5670" width="570" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--73" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;المريض id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-500" y="5910" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--74" value="&lt;span style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;الطبيب id&lt;/b&gt;&lt;/span&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-500" y="6035" width="470" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--75" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;التشخيص&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-490" y="6150" width="460" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--76" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;الوصفه الطبيه&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-495" y="6260" width="470" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--78" value="" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="590" y="6705" width="570" height="655" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--79" value="" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="-300" y="6712" width="561" height="750" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--80" value="&lt;font style=&quot;font-size: 58px;&quot;&gt;&lt;b&gt;جدول المواعيد&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="-300" y="6701" width="560" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--82" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 58px;&quot;&gt;جدول الفحوصات والمعمل&lt;/font&gt;&lt;/b&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="590" y="6700" width="570" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--84" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;تاريخ -ووقت المواعيد&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="7180" width="485" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--85" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;حالة المواعيد(تم الدخول -ملغي)&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-250" y="7300" width="450" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--88" value="&lt;span style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;النتائج&lt;/b&gt;&lt;/span&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="625" y="7180" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--89" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;نوع التحليل&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="630" y="7060" width="480" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--90" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;المريض id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="620" y="6940" width="490" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--91" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-275" y="6820" width="510" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--92" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="620" y="6820" width="500" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--93" value="" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="22.5" y="7650" width="890" height="748" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--94" value="&lt;font style=&quot;font-size: 58px;&quot;&gt;&lt;b&gt;جدول مراقبة النظام(النشاطات)&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="20" y="7620" width="890" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--95" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;الوقت -التاريخ&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="8220" width="750" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--96" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;نوع العملية (تسجيل الدخول -اضافة مريض -حذف موعد -تسجيل خروج)&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="8010" width="770" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--97" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;المستخدم id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="62.5" y="7900" width="787.5" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="7aV6smL6OTg7UYSk7tC--98" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="62.5" y="7770" width="790" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QVKx6gKrfvt59RTkLeTW-3" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;المريض id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-270" y="6950" width="500" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QVKx6gKrfvt59RTkLeTW-5" value="&lt;font style=&quot;font-size: 42px;&quot;&gt;&lt;b&gt;االطبيب id&lt;/b&gt;&lt;/font&gt;" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-270" y="7070" width="490" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
